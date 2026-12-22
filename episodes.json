@@ -1,0 +1,4 @@
+[
+ {"nr": 1, "title": "Lag vs Captcha", "fighters": ["lag", "captcha"], "winner": "lag", "date": "2026-12-22", "file": "lagleague-01-lag-vs-captcha.mp4"},
+ {"nr": 2, "title": "Lag vs Pop-up", "fighters": ["lag", "popup"], "winner": "popup", "date": "2026-12-23", "file": "lagleague-02-lag-vs-popup.mp4"}
+]

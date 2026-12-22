@@ -22,5 +22,101 @@
   "date": "2026-12-23",
   "file": "lagleague-02-lag-vs-popup.mp4",
   "posts": 2
+ },
+ {
+  "nr": 3,
+  "title": "Pop-up vs Update",
+  "fighters": [
+   "popup",
+   "update"
+  ],
+  "winner": "update",
+  "date": "2026-12-26",
+  "file": "lagleague-03-popup-vs-update.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 4,
+  "title": "Captcha vs Low Battery",
+  "fighters": [
+   "captcha",
+   "battery"
+  ],
+  "winner": "battery",
+  "date": "2026-12-30",
+  "file": "lagleague-04-captcha-vs-battery.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 5,
+  "title": "Lag vs Update",
+  "fighters": [
+   "lag",
+   "update"
+  ],
+  "winner": "lag",
+  "date": "2027-01-02",
+  "file": "lagleague-05-lag-vs-update.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 6,
+  "title": "Pop-up vs Low Battery",
+  "fighters": [
+   "popup",
+   "battery"
+  ],
+  "winner": "popup",
+  "date": "2027-01-06",
+  "file": "lagleague-06-popup-vs-battery.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 7,
+  "title": "Captcha vs Update",
+  "fighters": [
+   "captcha",
+   "update"
+  ],
+  "winner": "captcha",
+  "date": "2027-01-09",
+  "file": "lagleague-07-captcha-vs-update.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 8,
+  "title": "Lag vs Low Battery",
+  "fighters": [
+   "lag",
+   "battery"
+  ],
+  "winner": "battery",
+  "date": "2027-01-13",
+  "file": "lagleague-08-lag-vs-battery.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 9,
+  "title": "Captcha vs Pop-up",
+  "fighters": [
+   "captcha",
+   "popup"
+  ],
+  "winner": "captcha",
+  "date": "2027-01-16",
+  "file": "lagleague-09-captcha-vs-popup.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 10,
+  "title": "Update vs Low Battery",
+  "fighters": [
+   "update",
+   "battery"
+  ],
+  "winner": "update",
+  "date": "2027-01-20",
+  "file": "lagleague-10-update-vs-battery.mp4",
+  "posts": 2
  }
 ]

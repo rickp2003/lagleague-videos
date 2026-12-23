@@ -24,6 +24,30 @@
   "posts": 2
  },
  {
+  "nr": 5,
+  "title": "Lag vs Update",
+  "fighters": [
+   "lag",
+   "update"
+  ],
+  "winner": "lag",
+  "date": "2026-12-24",
+  "file": "lagleague-05-lag-vs-update.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 6,
+  "title": "Pop-up vs Low Battery",
+  "fighters": [
+   "popup",
+   "battery"
+  ],
+  "winner": "popup",
+  "date": "2026-12-25",
+  "file": "lagleague-06-popup-vs-battery.mp4",
+  "posts": 2
+ },
+ {
   "nr": 3,
   "title": "Pop-up vs Update",
   "fighters": [
@@ -33,6 +57,42 @@
   "winner": "update",
   "date": "2026-12-26",
   "file": "lagleague-03-popup-vs-update.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 7,
+  "title": "Captcha vs Update",
+  "fighters": [
+   "captcha",
+   "update"
+  ],
+  "winner": "captcha",
+  "date": "2026-12-27",
+  "file": "lagleague-07-captcha-vs-update.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 8,
+  "title": "Lag vs Low Battery",
+  "fighters": [
+   "lag",
+   "battery"
+  ],
+  "winner": "battery",
+  "date": "2026-12-28",
+  "file": "lagleague-08-lag-vs-battery.mp4",
+  "posts": 2
+ },
+ {
+  "nr": 9,
+  "title": "Captcha vs Pop-up",
+  "fighters": [
+   "captcha",
+   "popup"
+  ],
+  "winner": "captcha",
+  "date": "2026-12-29",
+  "file": "lagleague-09-captcha-vs-popup.mp4",
   "posts": 2
  },
  {
@@ -48,66 +108,6 @@
   "posts": 2
  },
  {
-  "nr": 5,
-  "title": "Lag vs Update",
-  "fighters": [
-   "lag",
-   "update"
-  ],
-  "winner": "lag",
-  "date": "2027-01-02",
-  "file": "lagleague-05-lag-vs-update.mp4",
-  "posts": 2
- },
- {
-  "nr": 6,
-  "title": "Pop-up vs Low Battery",
-  "fighters": [
-   "popup",
-   "battery"
-  ],
-  "winner": "popup",
-  "date": "2027-01-06",
-  "file": "lagleague-06-popup-vs-battery.mp4",
-  "posts": 2
- },
- {
-  "nr": 7,
-  "title": "Captcha vs Update",
-  "fighters": [
-   "captcha",
-   "update"
-  ],
-  "winner": "captcha",
-  "date": "2027-01-09",
-  "file": "lagleague-07-captcha-vs-update.mp4",
-  "posts": 2
- },
- {
-  "nr": 8,
-  "title": "Lag vs Low Battery",
-  "fighters": [
-   "lag",
-   "battery"
-  ],
-  "winner": "battery",
-  "date": "2027-01-13",
-  "file": "lagleague-08-lag-vs-battery.mp4",
-  "posts": 2
- },
- {
-  "nr": 9,
-  "title": "Captcha vs Pop-up",
-  "fighters": [
-   "captcha",
-   "popup"
-  ],
-  "winner": "captcha",
-  "date": "2027-01-16",
-  "file": "lagleague-09-captcha-vs-popup.mp4",
-  "posts": 2
- },
- {
   "nr": 10,
   "title": "Update vs Low Battery",
   "fighters": [
@@ -115,8 +115,86 @@
    "battery"
   ],
   "winner": "update",
-  "date": "2027-01-20",
+  "date": "2026-12-31",
   "file": "lagleague-10-update-vs-battery.mp4",
   "posts": 2
+ },
+ {
+  "nr": 11,
+  "title": "Lag vs Captcha REMATCH",
+  "fighters": [
+   "lag",
+   "captcha"
+  ],
+  "winner": "captcha",
+  "date": "2027-01-02",
+  "file": "lagleague-11-lag-vs-captcha-rematch.mp4",
+  "posts": 2,
+  "rematch": true
+ },
+ {
+  "nr": 12,
+  "title": "Lag vs Pop-up REMATCH",
+  "fighters": [
+   "lag",
+   "popup"
+  ],
+  "winner": "lag",
+  "date": "2027-01-06",
+  "file": "lagleague-12-lag-vs-popup-rematch.mp4",
+  "posts": 2,
+  "rematch": true
+ },
+ {
+  "nr": 13,
+  "title": "Captcha vs Low Battery REMATCH",
+  "fighters": [
+   "captcha",
+   "battery"
+  ],
+  "winner": "captcha",
+  "date": "2027-01-09",
+  "file": "lagleague-13-captcha-vs-battery-rematch.mp4",
+  "posts": 2,
+  "rematch": true
+ },
+ {
+  "nr": 14,
+  "title": "Pop-up vs Update REMATCH",
+  "fighters": [
+   "popup",
+   "update"
+  ],
+  "winner": "popup",
+  "date": "2027-01-13",
+  "file": "lagleague-14-popup-vs-update-rematch.mp4",
+  "posts": 2,
+  "rematch": true
+ },
+ {
+  "nr": 15,
+  "title": "Lag vs Update REMATCH",
+  "fighters": [
+   "lag",
+   "update"
+  ],
+  "winner": "update",
+  "date": "2027-01-16",
+  "file": "lagleague-15-lag-vs-update-rematch.mp4",
+  "posts": 2,
+  "rematch": true
+ },
+ {
+  "nr": 16,
+  "title": "Captcha vs Pop-up REMATCH",
+  "fighters": [
+   "captcha",
+   "popup"
+  ],
+  "winner": "popup",
+  "date": "2027-01-20",
+  "file": "lagleague-16-captcha-vs-popup-rematch.mp4",
+  "posts": 2,
+  "rematch": true
  }
 ]

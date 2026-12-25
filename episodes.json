@@ -36,16 +36,17 @@
   "posts": 2
  },
  {
-  "nr": 6,
-  "title": "Pop-up vs Low Battery",
+  "nr": 17,
+  "title": "In This Town (story)",
   "fighters": [
-   "popup",
-   "battery"
+   "lag",
+   "update"
   ],
-  "winner": "popup",
+  "winner": "lag",
   "date": "2026-12-25",
-  "file": "lagleague-06-popup-vs-battery.mp4",
-  "posts": 2
+  "file": "lagleague-17-in-this-town.mp4",
+  "posts": 2,
+  "story": true
  },
  {
   "nr": 3,
@@ -196,5 +197,17 @@
   "file": "lagleague-16-captcha-vs-popup-rematch.mp4",
   "posts": 2,
   "rematch": true
+ },
+ {
+  "nr": 6,
+  "title": "Pop-up vs Low Battery",
+  "fighters": [
+   "popup",
+   "battery"
+  ],
+  "winner": "popup",
+  "date": "2027-01-23",
+  "file": "lagleague-06-popup-vs-battery.mp4",
+  "posts": 2
  }
 ]

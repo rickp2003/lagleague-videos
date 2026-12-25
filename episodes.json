@@ -1,213 +1,279 @@
 [
- {
-  "nr": 1,
-  "title": "Lag vs Captcha",
-  "fighters": [
-   "lag",
-   "captcha"
-  ],
-  "winner": "lag",
-  "date": "2026-12-22",
-  "file": "lagleague-01-lag-vs-captcha.mp4",
-  "posts": 2
- },
- {
-  "nr": 2,
-  "title": "Lag vs Pop-up",
-  "fighters": [
-   "lag",
-   "popup"
-  ],
-  "winner": "popup",
-  "date": "2026-12-23",
-  "file": "lagleague-02-lag-vs-popup.mp4",
-  "posts": 2
- },
- {
-  "nr": 5,
-  "title": "Lag vs Update",
-  "fighters": [
-   "lag",
-   "update"
-  ],
-  "winner": "lag",
-  "date": "2026-12-24",
-  "file": "lagleague-05-lag-vs-update.mp4",
-  "posts": 2
- },
- {
-  "nr": 17,
-  "title": "In This Town (story)",
-  "fighters": [
-   "lag",
-   "update"
-  ],
-  "winner": "lag",
-  "date": "2026-12-25",
-  "file": "lagleague-17-in-this-town-v3.mp4",
-  "posts": 2,
-  "story": true
- },
- {
-  "nr": 3,
-  "title": "Pop-up vs Update",
-  "fighters": [
-   "popup",
-   "update"
-  ],
-  "winner": "update",
-  "date": "2026-12-26",
-  "file": "lagleague-03-popup-vs-update.mp4",
-  "posts": 2
- },
- {
-  "nr": 7,
-  "title": "Captcha vs Update",
-  "fighters": [
-   "captcha",
-   "update"
-  ],
-  "winner": "captcha",
-  "date": "2026-12-27",
-  "file": "lagleague-07-captcha-vs-update.mp4",
-  "posts": 2
- },
- {
-  "nr": 8,
-  "title": "Lag vs Low Battery",
-  "fighters": [
-   "lag",
-   "battery"
-  ],
-  "winner": "battery",
-  "date": "2026-12-28",
-  "file": "lagleague-08-lag-vs-battery.mp4",
-  "posts": 2
- },
- {
-  "nr": 9,
-  "title": "Captcha vs Pop-up",
-  "fighters": [
-   "captcha",
-   "popup"
-  ],
-  "winner": "captcha",
-  "date": "2026-12-29",
-  "file": "lagleague-09-captcha-vs-popup.mp4",
-  "posts": 2
- },
- {
-  "nr": 4,
-  "title": "Captcha vs Low Battery",
-  "fighters": [
-   "captcha",
-   "battery"
-  ],
-  "winner": "battery",
-  "date": "2026-12-30",
-  "file": "lagleague-04-captcha-vs-battery.mp4",
-  "posts": 2
- },
- {
-  "nr": 10,
-  "title": "Update vs Low Battery",
-  "fighters": [
-   "update",
-   "battery"
-  ],
-  "winner": "update",
-  "date": "2026-12-31",
-  "file": "lagleague-10-update-vs-battery.mp4",
-  "posts": 2
- },
- {
-  "nr": 11,
-  "title": "Lag vs Captcha REMATCH",
-  "fighters": [
-   "lag",
-   "captcha"
-  ],
-  "winner": "captcha",
-  "date": "2027-01-02",
-  "file": "lagleague-11-lag-vs-captcha-rematch.mp4",
-  "posts": 2,
-  "rematch": true
- },
- {
-  "nr": 12,
-  "title": "Lag vs Pop-up REMATCH",
-  "fighters": [
-   "lag",
-   "popup"
-  ],
-  "winner": "lag",
-  "date": "2027-01-06",
-  "file": "lagleague-12-lag-vs-popup-rematch.mp4",
-  "posts": 2,
-  "rematch": true
- },
- {
-  "nr": 13,
-  "title": "Captcha vs Low Battery REMATCH",
-  "fighters": [
-   "captcha",
-   "battery"
-  ],
-  "winner": "captcha",
-  "date": "2027-01-09",
-  "file": "lagleague-13-captcha-vs-battery-rematch.mp4",
-  "posts": 2,
-  "rematch": true
- },
- {
-  "nr": 14,
-  "title": "Pop-up vs Update REMATCH",
-  "fighters": [
-   "popup",
-   "update"
-  ],
-  "winner": "popup",
-  "date": "2027-01-13",
-  "file": "lagleague-14-popup-vs-update-rematch.mp4",
-  "posts": 2,
-  "rematch": true
- },
- {
-  "nr": 15,
-  "title": "Lag vs Update REMATCH",
-  "fighters": [
-   "lag",
-   "update"
-  ],
-  "winner": "update",
-  "date": "2027-01-16",
-  "file": "lagleague-15-lag-vs-update-rematch.mp4",
-  "posts": 2,
-  "rematch": true
- },
- {
-  "nr": 16,
-  "title": "Captcha vs Pop-up REMATCH",
-  "fighters": [
-   "captcha",
-   "popup"
-  ],
-  "winner": "popup",
-  "date": "2027-01-20",
-  "file": "lagleague-16-captcha-vs-popup-rematch.mp4",
-  "posts": 2,
-  "rematch": true
- },
- {
-  "nr": 6,
-  "title": "Pop-up vs Low Battery",
-  "fighters": [
-   "popup",
-   "battery"
-  ],
-  "winner": "popup",
-  "date": "2027-01-23",
-  "file": "lagleague-06-popup-vs-battery.mp4",
-  "posts": 2
- }
+  {
+    "nr": 1,
+    "title": "Lag vs Captcha",
+    "fighters": [
+      "lag",
+      "captcha"
+    ],
+    "winner": "lag",
+    "date": "2026-12-22",
+    "file": "lagleague-01-lag-vs-captcha.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 2,
+    "title": "Lag vs Pop-up",
+    "fighters": [
+      "lag",
+      "popup"
+    ],
+    "winner": "popup",
+    "date": "2026-12-23",
+    "file": "lagleague-02-lag-vs-popup.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 5,
+    "title": "Lag vs Update",
+    "fighters": [
+      "lag",
+      "update"
+    ],
+    "winner": "lag",
+    "date": "2026-12-24",
+    "file": "lagleague-05-lag-vs-update.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 17,
+    "title": "In This Town (story)",
+    "fighters": [
+      "lag",
+      "update"
+    ],
+    "winner": "lag",
+    "date": "2026-12-25",
+    "file": "lagleague-17-in-this-town-v3.mp4",
+    "posts": 2,
+    "story": true
+  },
+  {
+    "nr": 3,
+    "title": "Pop-up vs Update",
+    "fighters": [
+      "popup",
+      "update"
+    ],
+    "winner": "update",
+    "date": "2027-01-02",
+    "file": "lagleague-03-popup-vs-update.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 7,
+    "title": "Captcha vs Update",
+    "fighters": [
+      "captcha",
+      "update"
+    ],
+    "winner": "captcha",
+    "date": "2027-01-06",
+    "file": "lagleague-07-captcha-vs-update.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 8,
+    "title": "Lag vs Low Battery",
+    "fighters": [
+      "lag",
+      "battery"
+    ],
+    "winner": "battery",
+    "date": "2027-01-09",
+    "file": "lagleague-08-lag-vs-battery.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 9,
+    "title": "Captcha vs Pop-up",
+    "fighters": [
+      "captcha",
+      "popup"
+    ],
+    "winner": "captcha",
+    "date": "2027-01-13",
+    "file": "lagleague-09-captcha-vs-popup.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 4,
+    "title": "Captcha vs Low Battery",
+    "fighters": [
+      "captcha",
+      "battery"
+    ],
+    "winner": "battery",
+    "date": "2027-01-16",
+    "file": "lagleague-04-captcha-vs-battery.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 10,
+    "title": "Update vs Low Battery",
+    "fighters": [
+      "update",
+      "battery"
+    ],
+    "winner": "update",
+    "date": "2027-01-20",
+    "file": "lagleague-10-update-vs-battery.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 11,
+    "title": "Lag vs Captcha REMATCH",
+    "fighters": [
+      "lag",
+      "captcha"
+    ],
+    "winner": "captcha",
+    "date": "2027-01-27",
+    "file": "lagleague-11-lag-vs-captcha-rematch.mp4",
+    "posts": 2,
+    "rematch": true
+  },
+  {
+    "nr": 12,
+    "title": "Lag vs Pop-up REMATCH",
+    "fighters": [
+      "lag",
+      "popup"
+    ],
+    "winner": "lag",
+    "date": "2027-01-30",
+    "file": "lagleague-12-lag-vs-popup-rematch.mp4",
+    "posts": 2,
+    "rematch": true
+  },
+  {
+    "nr": 13,
+    "title": "Captcha vs Low Battery REMATCH",
+    "fighters": [
+      "captcha",
+      "battery"
+    ],
+    "winner": "captcha",
+    "date": "2027-02-03",
+    "file": "lagleague-13-captcha-vs-battery-rematch.mp4",
+    "posts": 2,
+    "rematch": true
+  },
+  {
+    "nr": 14,
+    "title": "Pop-up vs Update REMATCH",
+    "fighters": [
+      "popup",
+      "update"
+    ],
+    "winner": "popup",
+    "date": "2027-02-06",
+    "file": "lagleague-14-popup-vs-update-rematch.mp4",
+    "posts": 2,
+    "rematch": true
+  },
+  {
+    "nr": 15,
+    "title": "Lag vs Update REMATCH",
+    "fighters": [
+      "lag",
+      "update"
+    ],
+    "winner": "update",
+    "date": "2027-02-10",
+    "file": "lagleague-15-lag-vs-update-rematch.mp4",
+    "posts": 2,
+    "rematch": true
+  },
+  {
+    "nr": 16,
+    "title": "Captcha vs Pop-up REMATCH",
+    "fighters": [
+      "captcha",
+      "popup"
+    ],
+    "winner": "popup",
+    "date": "2027-02-13",
+    "file": "lagleague-16-captcha-vs-popup-rematch.mp4",
+    "posts": 2,
+    "rematch": true
+  },
+  {
+    "nr": 6,
+    "title": "Pop-up vs Low Battery",
+    "fighters": [
+      "popup",
+      "battery"
+    ],
+    "winner": "popup",
+    "date": "2027-01-23",
+    "file": "lagleague-06-popup-vs-battery.mp4",
+    "posts": 2
+  },
+  {
+    "nr": 18,
+    "title": "In this town, you must prove you're human",
+    "fighters": [
+      "captcha"
+    ],
+    "winner": null,
+    "date": "2026-12-26",
+    "file": "lagleague-18-captcha.mp4",
+    "story": true
+  },
+  {
+    "nr": 19,
+    "title": "In this town, everybody is fully charged except me",
+    "fighters": [
+      "battery"
+    ],
+    "winner": null,
+    "date": "2026-12-27",
+    "file": "lagleague-19-battery.mp4",
+    "story": true
+  },
+  {
+    "nr": 20,
+    "title": "In this town, nobody ever clicks on me",
+    "fighters": [
+      "popup"
+    ],
+    "winner": null,
+    "date": "2026-12-28",
+    "file": "lagleague-20-popup.mp4",
+    "story": true
+  },
+  {
+    "nr": 21,
+    "title": "In this town, everybody says remind me later",
+    "fighters": [
+      "update"
+    ],
+    "winner": null,
+    "date": "2026-12-29",
+    "file": "lagleague-21-update.mp4",
+    "story": true
+  },
+  {
+    "nr": 22,
+    "title": "In this town, if you move, the Eye takes you",
+    "fighters": [
+      "lag"
+    ],
+    "winner": null,
+    "date": "2026-12-30",
+    "file": "lagleague-22-eye.mp4",
+    "story": true
+  },
+  {
+    "nr": 23,
+    "title": "In this town, everybody counts down except Lag",
+    "fighters": [
+      "lag"
+    ],
+    "winner": null,
+    "date": "2026-12-31",
+    "file": "lagleague-23-newyear.mp4",
+    "story": true
+  }
 ]
